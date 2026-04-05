@@ -1,11 +1,14 @@
 {
   "compilerOptions": {
-    "baseUrl": ".",         
+    "baseUrl": ".",
     "paths": {
-      "@/*": ["src/*"]      
+      "@/*": ["src/*"]
     },
     "ignoreDeprecations": "6.0"
   },
-  "include": ["src/**/*"],   // Include all source files
-  "exclude": ["node_modules"] 
+  "include": [
+    "src/**/*",
+    "src/Components/ShardComponent/CompanyExpertiest.jsx"
+  ], // Include all source files
+  "exclude": ["node_modules"]
 }

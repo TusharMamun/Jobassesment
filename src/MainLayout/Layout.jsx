@@ -7,11 +7,13 @@ import Footer from '../Components/ShardComponent/Footer'
 const Layout = () => {
   return (
 <>
-<Navbar/>
-<Container>
+<div className='bg-gray-50'>
+  <Navbar/>
+
     <Outlet></Outlet>
-</Container>
+
 <Footer/>
+</div>
 </>
   )
 }
